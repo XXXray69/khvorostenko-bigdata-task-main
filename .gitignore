@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite3
+*.sqlite3-*
+*.mdb
+*.accdb
+*.laccdb
+*.xlsx
+*.xls
+*.zip
+telegram-cloud-photo-*
